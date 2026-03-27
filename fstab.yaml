@@ -1,6 +1,6 @@
 mountpoints:
   /:
-    url: "https://author-p190658-e1989627.adobeaemcloud.com/bin/franklin.delivery/woutervangeluwe/techinsiders-ondemand-citisignal-aem-accs4/main"
+    url: "https://author-p190658-e1989627.adobeaemcloud.com/bin/franklin.delivery/woutervangeluwe/techinsidersod4-citisignal-aem-accs/main"
     type: "markup"
     suffix: ".html"
 folders:
